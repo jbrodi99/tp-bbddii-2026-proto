@@ -15,6 +15,7 @@ type Message struct {
 	Domain  string         `json:"domain"`
 	Entity  string         `json:"entity"`
 	Action  string         `json:"action"`
+	Fields  []string       `json:"fields,omitempty"`
 	Filters map[string]any `json:"filters,omitempty"`
 	Payload map[string]any `json:"payload,omitempty"`
 	Data    any            `json:"data,omitempty"`

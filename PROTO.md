@@ -22,6 +22,7 @@ Los 4 bytes iniciales indican la longitud del payload en big-endian. El receptor
   "domain":  "facturacion | personal | recursos",
   "entity":  "facturas | clientes | empleados | ...",
   "action":  "list | get | create | update | delete",
+  "fields":  ["id", "nombre"],
   "filters": { "campo": "valor" },
   "payload": { "campo": "valor" },
   "data":    null,
@@ -36,6 +37,7 @@ Los 4 bytes iniciales indican la longitud del payload en big-endian. El receptor
 | `domain`  | request           | A qué servicio enrutar (`facturacion`, `personal`, `recursos`) |
 | `entity`  | request           | Entidad sobre la que operar                      |
 | `action`  | request           | Operación CRUD a ejecutar                        |
+| `fields`  | request (list/get)| Proyección: columnas a devolver. Si se omite, devuelve todas |
 | `filters` | request (list/get)| Filtros opcionales de búsqueda                   |
 | `payload` | request (create/update) | Datos de la entidad a persistir            |
 | `data`    | response          | Resultado devuelto por el servicio               |
